@@ -1,6 +1,6 @@
 # Business Case 
 
-[Business Case](https://docs.google.com/spreadsheets/d/10TcJg7kH6QcM8pPn51pkdLqUlgkzEiyVahI1JgqMZBk/edit?usp=sharing)
+[Fluxo de caixa](https://docs.google.com/spreadsheets/d/10TcJg7kH6QcM8pPn51pkdLqUlgkzEiyVahI1JgqMZBk/edit?usp=sharing)
 
   ## 1. Valor Presente Líquido
 Considerações para realizar o cálculo do VPL do projeto:
@@ -17,7 +17,7 @@ Considerações para realizar o cálculo do VPL do projeto:
 
    [Media de Churn por setor](https://blog.vindi.com.br/media-de-churn-por-setor/)
 
-- Por fim, utilizando os compostos anteriores, foram feitos os cálculos do VP e VPL;
+- Por fim, utilizando os compostos anteriores, foram feitos os cálculos do VP e VPL.
 
    [Tabela com os resultados](https://docs.google.com/spreadsheets/d/10TcJg7kH6QcM8pPn51pkdLqUlgkzEiyVahI1JgqMZBk/edit?usp=sharing)
 
@@ -28,7 +28,7 @@ O projeto não terá retorno dentro da projeção de 24 meses, pelo contrário, 
 Ao finalizar a projeção do fluxo de caixas, obtivemos o Índice Benefício-Custo em 0,526021345, destarte, podemos concluir a inviabilidade do projeto.
 
 ## 4. Benefícios do projeto
-Segurança - Sistema de autenticação para proteção dos dados dos usuários).
+Segurança - Sistema de autenticação para proteção dos dados dos usuários.
 
 ## 5. Riscos
 Poucas formas de monetização;
