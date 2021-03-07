@@ -28,7 +28,7 @@ O projeto não terá retorno dentro da projeção de 24 meses, pelo contrário, 
 Ao finalizar a projeção do fluxo de caixas, obtivemos o Índice Benefício-Custo em 0,526021345, destarte, podemos concluir a inviabilidade do projeto.
 
 ## 4. Benefícios do projeto
-Segurança (Sistema de autenticação para proteção dos dados dos usuários).
+Segurança - Sistema de autenticação para proteção dos dados dos usuários).
 
 ## 5. Riscos
 Poucas formas de monetização;
