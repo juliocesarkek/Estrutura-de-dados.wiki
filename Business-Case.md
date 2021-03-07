@@ -1,5 +1,5 @@
 # Business Case 
-      [Business Case](https://docs.google.com/spreadsheets/d/10TcJg7kH6QcM8pPn51pkdLqUlgkzEiyVahI1JgqMZBk/edit?usp=sharing)
+[Business Case](https://docs.google.com/spreadsheets/d/10TcJg7kH6QcM8pPn51pkdLqUlgkzEiyVahI1JgqMZBk/edit?usp=sharing)
 
   ## 1. Valor Presente Líquido
         Considerações para realizar o cálculo do VPL do projeto:
