@@ -3,9 +3,13 @@
 
   ## 1. Valor Presente Líquido
 Considerações para realizar o cálculo do VPL do projeto:
+
 ⋅⋅*Despesas com pessoas, seguindo a média nacional de acordo com a área correspondente;
+
 ⋅⋅*Custo de Aquisição de cliente, com investimento pré determinado mensal e obtenção de clientes variados, especulativos;
+
 ⋅⋅*Cálculo do ganho sem Churn Rate, tendo em vista o ganho médio aplicado com propagandas em apps no Brasil;
+
 [Ganho médio aplicado com propagandas em app](https://emalta.com.br/quanto-se-pode-ganhar-criando-apps/#:~:text=Quando%20o%20usuário%20compra%20um,algo%20em%20torno%20de%2030%25)
 
          ⋅⋅*Por segundo, cálculo do ganho com Churn Rate com a aplicação na tabela anterior;
